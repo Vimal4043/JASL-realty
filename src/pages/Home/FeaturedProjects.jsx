@@ -29,6 +29,14 @@ export default function FeaturedProjects() {
             Explore our latest featured projects and find the right space for
             you.
           </p>
+
+          <p className="mx-auto max-w-2xl text-sm leading-6 text-[#063D2E]/65 md:text-base">
+            Premium PG & Guest house
+          </p>
+
+          <p className="mx-auto max-w-2xl text-sm leading-6 text-[#063D2E]/65 md:text-base">
+            Premium service apartment
+          </p>
         </div>
 
         {/* =====================================================
